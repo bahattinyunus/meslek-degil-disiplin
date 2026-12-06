@@ -119,3 +119,7 @@ Bu repo, **Prof. Dr. Selçuk Şirin'in** üniversite tercihi yapacak gençlere y
 
 ---
 *Bu rehbere katkıda bulunmak (pull request) ve yeni disiplin/adaptasyon senaryoları eklemek isterseniz, lütfen katkı yönergelerimizi okuyun!*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

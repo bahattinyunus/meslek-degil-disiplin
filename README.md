@@ -120,10 +120,12 @@ Bu repo, **Prof. Dr. Selçuk Şirin'in** üniversite tercihi yapacak gençlere y
 ---
 *Bu rehbere katkıda bulunmak (pull request) ve yeni disiplin/adaptasyon senaryoları eklemek isterseniz, lütfen katkı yönergelerimizi okuyun!*
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
